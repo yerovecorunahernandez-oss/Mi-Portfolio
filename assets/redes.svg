@@ -1,0 +1,31 @@
+<svg viewBox="0 0 320 160" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".7" fill="#6990be" opacity=".34"/></pattern>
+    <linearGradient id="tapa" x2=".95" y2=".78"><stop stop-color="#7ac9ff"/><stop offset=".46" stop-color="#428dff"/><stop offset="1" stop-color="#254bb7"/></linearGradient>
+    <linearGradient id="frente" x2="0" y2="1"><stop stop-color="#123f98"/><stop offset="1" stop-color="#0a1e47"/></linearGradient>
+    <linearGradient id="claro" x2=".5" y2="1"><stop stop-color="#b3f3ff"/><stop offset="1" stop-color="#66b2ff"/></linearGradient>
+    <filter id="luz" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3"/></filter>
+    <g id="cables" stroke="#326ed3" stroke-width=".8">
+      <path d="M-5 57h42l32 32h59M20 110h48l13-13h46M-1 135h70l27-27h39M48 38h21l33 33h34M78 20l39 39h10"/>
+      <circle cx="20" cy="110" r="2"/><circle cx="48" cy="38" r="2"/><circle cx="78" cy="20" r="2"/>
+      <path d="M37 57l18 18m14 60 12-12" stroke="#83e9ff"/>
+      <circle cx="37" cy="57" r="2" fill="#70cfff"/><circle cx="96" cy="108" r="1.7" fill="#70cfff"/>
+    </g>
+    <g id="servidor">
+      <path d="m106 41 54 24 54-24v14l-54 25-54-25Z" fill="url(#frente)" stroke="#639ffe"/>
+      <path d="M160 65v15l54-25V41Z" fill="#091b45" stroke="#528ae1"/>
+      <path d="m106 41 54-24 54 24-54 25Z" fill="url(#tapa)" stroke="#98d9ff"/>
+      <path d="m113 51 18 8m5 2 3 1" stroke="#94e9ff" stroke-width="2.6"/>
+      <path d="m172 67 19-9" stroke="#477dd4" stroke-width="2"/>
+      <circle cx="199" cy="54" r="1.8" fill="#66ffd9"/><circle cx="206" cy="51" r="1.8" fill="#91d3ff"/>
+    </g>
+  </defs>
+  <rect width="320" height="160" fill="url(#grid)"/>
+  <use href="#cables"/><use href="#cables" transform="translate(320 0) scale(-1 1)"/>
+  <path d="m160 65 80 37-80 39-80-39Z" fill="#1675ff" filter="url(#luz)" opacity=".55"/>
+  <path d="m160 63 77 36v8l-77 37-77-37v-8Z" fill="#0b204c" stroke="#4579cd"/>
+  <path d="m160 63 77 36-77 37-77-37Z" fill="#12346a" stroke="#72baff"/>
+  <path d="m160 70 63 29-63 30-63-30Z" stroke="#3373ee"/>
+  <use href="#servidor" y="42"/><use href="#servidor" y="21"/><use href="#servidor"/>
+  <g stroke="#c6ecff" stroke-width="1.7"><path d="m151 39 9 4 9-4m-9 4v5"/><ellipse cx="149" cy="38" rx="4" ry="2"/><ellipse cx="171" cy="38" rx="4" ry="2"/><ellipse cx="160" cy="49" rx="4" ry="2"/></g>
+</svg>
