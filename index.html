@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es" data-tema="oscuro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Yerover Coruña Hernández, estudiante de Sistemas Microinformáticos y Redes en Las Palmas de Gran Canaria. Proyectos de redes, seguridad en el taller y reciclaje electrónico.">
+  <title>Yerover Coruña Hernández · Sistemas y redes</title>
+  <script>
+    try {
+      if (localStorage.getItem('yc-tema') === 'claro') document.documentElement.dataset.tema = 'claro';
+    } catch {}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231964fa'/%3E%3Cpath d='m6 8 8 8-8 8m10-1h10' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <svg class="simbolos" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="terminal" viewBox="0 0 24 24"><path d="m2 5 7 7-7 7m10 0h10"/></symbol>
+    <symbol id="sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+    <symbol id="luna" viewBox="0 0 24 24"><path d="M20.9 13.2A9 9 0 0 1 10.8 3.1a9 9 0 1 0 10.1 10.1Z"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="cerrar" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="flecha" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="descarga" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path d="M9 22v-3c-4.5 1.4-4.5-2-6-2.5m12 5.5v-3.5a3 3 0 0 0-.9-2.3c3.1-.35 6.4-1.55 6.4-7a5.5 5.5 0 0 0-1.5-3.8 5 5 0 0 0-.15-3.6s-1.2-.35-3.95 1.45a13 13 0 0 0-5.8 0C6.35 1.45 5.15 1.8 5.15 1.8A5 5 0 0 0 5 5.4a5.5 5.5 0 0 0-1.5 3.8c0 5.45 3.3 6.65 6.4 7a3 3 0 0 0-.9 2.3V22"/></symbol>
+    <symbol id="correo" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="formacion" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5Zm4 2v6q7 5 14 0v-6m3-1v6"/></symbol>
+    <symbol id="red" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-4h14v4m-7-8v4"/></symbol>
+    <symbol id="equipo" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2m0-18a4 4 0 0 1 0 8m2 3a5 5 0 0 1 4 5v2"/></symbol>
+    <symbol id="documento" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5v6h5M9 12h6m-6 4h6"/></symbol>
+    <symbol id="tabla" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 9h20M2 15h20M9 9v12"/></symbol>
+  </svg>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="ancho barra">
+      <a href="#inicio" class="marca" aria-label="Yerover, inicio"><svg aria-hidden="true"><use href="#terminal"/></svg>Yerover<span>.</span></a>
+      <nav id="enlaces" aria-label="Principal">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="controles">
+        <div class="tema" role="group" aria-label="Tema de la página">
+          <button type="button" data-color="oscuro" aria-label="Fondo negro" title="Fondo negro" aria-pressed="true"><svg aria-hidden="true"><use href="#luna"/></svg></button>
+          <button type="button" data-color="claro" aria-label="Fondo blanco" title="Fondo blanco" aria-pressed="false"><svg aria-hidden="true"><use href="#sol"/></svg></button>
+        </div>
+        <button class="abrir" type="button" aria-expanded="false" aria-label="Menú" aria-controls="enlaces">
+          <svg aria-hidden="true"><use href="#menu"/></svg><svg aria-hidden="true"><use href="#cerrar"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="contenido">
+    <section id="inicio" class="portada" aria-label="Presentación">
+      <div class="ancho presentacion">
+        <div class="intro">
+          <div class="estado"><span></span>Abierto a oportunidades</div>
+          <h1>Yerover<br><span>Coruña Hernández</span></h1>
+          <p>Estudiante de <strong>Sistemas Microinformáticos y Redes</strong>. Me interesa cómo se conectan los equipos y cómo resolver problemas informáticos del día a día.</p>
+          <div class="acciones">
+            <a class="boton primario" href="#proyectos">Ver proyectos <svg aria-hidden="true"><use href="#flecha"/></svg></a>
+            <a class="boton" href="curriculum.pdf" download="CV-Yerover-Coruna-Hernandez.pdf"><svg aria-hidden="true"><use href="#descarga"/></svg>Descargar CV</a>
+          </div>
+          <div class="metadatos">
+            <span><svg aria-hidden="true"><use href="#pin"/></svg>Las Palmas de Gran Canaria</span>
+            <a href="https://github.com/yerovecorunahernandez-oss" aria-label="Perfil de GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+            <a href="#contacto" aria-label="Ir a contacto" title="Contacto"><svg aria-hidden="true"><use href="#correo"/></svg></a>
+          </div>
+        </div>
+        <div class="retrato">
+          <svg class="circuitos" viewBox="0 0 820 560" aria-hidden="true">
+            <defs>
+              <g id="trazas">
+                <path d="M0 109h90l43 43h65l61 61h60M45 87h100l40 40h45l46 46h32M40 265h88l60-60h130M106 309h32l36-36h115M31 428h73l105-105h71M132 471h30l99-99h56M78 329h33M86 350h46l77-77"/>
+                <circle cx="45" cy="87" r="4"/><circle cx="40" cy="265" r="3"/><circle cx="106" cy="309" r="3"/><circle cx="132" cy="471" r="4"/><circle cx="78" cy="329" r="3"/>
+                <path class="vivo" d="M0 109h90l43 43h65l61 61h60M31 428h73l105-105h71"/>
+                <g class="nodos"><circle cx="133" cy="152" r="3.3"/><circle cx="104" cy="428" r="3.5"/><circle cx="128" cy="265" r="3"/></g>
+              </g>
+            </defs>
+            <use href="#trazas"/><use href="#trazas" transform="translate(820 560) rotate(180)"/>
+          </svg>
+          <div class="foto"><img src="assets/yerover.webp" width="900" height="1125" fetchpriority="high" alt="Retrato de Yerover Coruña Hernández con un fondo de servidores"></div>
+          <div class="consola" aria-hidden="true"><svg><use href="#terminal"/></svg><span>yerover<span>@</span>smr</span>:~$<i></i></div>
+        </div>
+      </div>
+    </section>
+    <section id="sobre-mi" class="ancho bloque">
+      <h2><span>01.</span> Sobre mí</h2>
+      <div class="bio">
+        <div>
+          <p>Estudio el ciclo de grado medio de <strong>Sistemas Microinformáticos y Redes (SMR)</strong>. En mis trabajos de clase he comparado modelos de red y estudiado cómo trabajar con seguridad en un taller informático.</p>
+          <p>Busco mi primera experiencia profesional en informática. Me gusta trabajar en equipo, organizar las tareas y aprender de las personas con las que colaboro.</p>
+        </div>
+        <div id="curriculum" class="estudios">
+          <div><svg aria-hidden="true"><use href="#formacion"/></svg><div><h3>Grado medio en SMR</h3><span>En curso</span></div></div>
+          <div><svg aria-hidden="true"><use href="#formacion"/></svg><div><h3>Educación Secundaria Obligatoria</h3><span>Finalizada</span></div></div>
+          <a href="curriculum.pdf" download="CV-Yerover-Coruna-Hernandez.pdf">Currículum en PDF <svg aria-hidden="true"><use href="#descarga"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="proyectos" class="ancho bloque">
+      <h2><span>02.</span> Proyectos <span class="extra">de clase</span></h2>
+      <div class="proyectos">
+        <article>
+          <div class="arte"><img src="assets/redes.svg" alt="" width="320" height="160" loading="lazy"></div>
+          <div class="texto">
+            <small>Redes locales</small>
+            <h3>Modelos de red y protocolos</h3>
+            <p>Comparé TCP/IP, OSI e IEEE 802 en un esquema visual para explicar cómo viajan los datos por una red.</p>
+            <details><summary>Ver ejemplo</summary><p>Al abrir una web por wifi, HTTP gestiona la petición, IP permite dirigir los paquetes e IEEE 802.11 define cómo se transmiten por el enlace inalámbrico. El modelo OSI ayuda a situar cada función en una capa.</p></details>
+          </div>
+        </article>
+        <article>
+          <div class="arte"><img src="assets/taller.svg" alt="" width="320" height="160" loading="lazy"></div>
+          <div class="texto">
+            <small>Prevención de riesgos</small>
+            <h3>Seguridad en el taller informático</h3>
+            <p>Identifiqué situaciones de riesgo en el taller y relacioné cada una con medidas de prevención y protección.</p>
+            <details><summary>Ver ejemplo</summary><p>Un cable que cruza un pasillo puede provocar una caída. Llevarlo por una canaleta y mantener despejada la zona de paso reduce ese riesgo.</p></details>
+          </div>
+        </article>
+        <article>
+          <div class="arte"><img src="assets/residuos.svg" alt="" width="320" height="160" loading="lazy"></div>
+          <div class="texto">
+            <small>Sostenibilidad</small>
+            <h3>Gestión de residuos informáticos</h3>
+            <p>Estudié cuándo reutilizar componentes y cómo gestionar los residuos de aparatos eléctricos y electrónicos (RAEE).</p>
+            <details><summary>Ver ejemplo</summary><p>Un módulo de memoria que funciona puede aprovecharse en otro equipo compatible. Si está averiado y ya no se puede reparar, debe ir a un punto de recogida de residuos electrónicos.</p></details>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="habilidades" class="ancho bloque">
+      <h2><span>03.</span> Habilidades</h2>
+      <div class="habilidades">
+        <div><svg aria-hidden="true"><use href="#red"/></svg><div><h3>Fundamentos de redes</h3><p>Modelos de comunicación, capas y protocolos.</p></div></div>
+        <div><svg aria-hidden="true"><use href="#documento"/></svg><div><h3>Microsoft Word</h3><p>Redacción, edición y formato de documentos.</p></div></div>
+        <div><svg aria-hidden="true"><use href="#tabla"/></svg><div><h3>Microsoft Excel</h3><p>Organización de datos en hojas de cálculo.</p></div></div>
+        <div><svg aria-hidden="true"><use href="#equipo"/></svg><div><h3>Trabajo en equipo</h3><p>Organización, puntualidad y adaptación a nuevas tareas.</p></div></div>
+      </div>
+      <p class="idiomas"><strong>Idiomas</strong> Español e inglés</p>
+    </section>
+    <section id="contacto" class="contacto">
+      <div class="ancho bloque">
+        <h2><span>04.</span> Contacto</h2>
+        <div class="fila">
+          <div><h3>¿Hablamos?</h3><p>Busco oportunidades para aprender y aportar en un equipo de informática. Tengo disponibilidad a jornada completa.</p></div>
+          <div class="datos">
+            <a href="mailto:yerovecorunahernandez@gmail.com"><svg aria-hidden="true"><use href="#correo"/></svg>yerovecorunahernandez@gmail.com</a>
+            <a href="https://github.com/yerovecorunahernandez-oss"><svg aria-hidden="true"><use href="#github"/></svg>GitHub <svg class="externo" aria-hidden="true"><use href="#flecha"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="ancho fila"><span>© 2026 Yerover Coruña Hernández</span><a href="#inicio">Volver arriba <svg aria-hidden="true"><use href="#flecha"/></svg></a></footer>
+  <script src="interfaz.js"></script>
+</body>
+</html>
